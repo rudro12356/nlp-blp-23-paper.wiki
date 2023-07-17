@@ -16,3 +16,20 @@
 
 5. How we can make improvements on the model - R, I
     1. Proposing a model that is robust against concept drift
+
+### What is concept drift?
+    
+    P_t1 (Y|X) ≠ P_t2 (Y|X) → Here, Y is the label (or our prediction task), X is the input (lyrics or its distribution). Here, concept component is the posterior class probability P(Y|X) within temporal contexts t1 and t2. 
+    
+    - Scenario 1: t1 is pre-2000 and t2 is post-2000 and the task is to predict the name of the artist (Y). In this case, the context is the time t1 and t2.
+    - Scenario 2: t1 is one artist and t2 is another artist and the task is to predict the timeline of the lyrics (X).
+
+### Newfound challenge:
+If we use the verbatim lyrics as input (X), then say for lyrics of a song “ABC” written in 1995 will be no different in the year 2005. “ABC” will forever be considered a piece of lyrics written in the year 1995 (fact). So, the posterior class probability P_1995 (”ARTST-X”|”ABC”) will be equal to the posterior class probability P_2005 (”ARTIST-X”|”ABC”). Therefore, we will not be able to observe any concept drift if we use the verbatim lyrics as input (X).
+    
+    So, we will consider the distribution difference of the lyrics “ABC” and the distribution of some other lyrics “PQR”. We will define a “drift threshold” which will be a threshold of the distributional difference. If the distributional difference is within the “drift threshold”, we are ideally expecting the ML model to make a mistake. In such an occurrence, a predictive ML model will incorrectly predict either “ABC” to be from 2005 or “PQR” to be from 1995.
+
+### Evaluation tasks:
+    1. RQ1. Is “drift threshold” a good indicator of performance shift?
+    2. RQ2. Does prediction performance (timeline prediction, artist prediction, genre prediction etc.) (F1-score, precision, recall) vary with/without concept drift correction
+    3. RQ3. If a lyrics generator model M1 is unware of concept drift and a lyrics generator model M2 is aware of concept drift, will the difference in lyrics generation performance (evaluated in a user study) between M1 and M2 be statistically significant?
