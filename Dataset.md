@@ -3,7 +3,7 @@ Below is a table of the list of Bengali musicians and music bands we are relying
 
 
 
-.Pre 2000 | Link | Post 2000 | Link | Mixed | Link
+Pre 2000 | Link | Post 2000 | Link | Mixed | Link
 -- | -- | -- | -- | -- | --
 Manna Dey | https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi2p-evh9L_AhWRGlkFHcpkBb0QFnoECA4QAQ&url=https%3A%2F%2Fwww.indiankalakar.com%2Flyrics_bengali_songs_by_singer_MANNA_DEY_sid_325.html&usg=AOvVaw182eL_7PST6dhKfn2WO5Vf&opi=89978449 | Tahsan | https://lyrics71.net/artist/tahsan/ | Miles | https://banglaganlyrics.wordpress.com/tag/মাইলস/
 Hemonto Mukherjee | https://lyricsbengali.in/album/best-of-hemanta-mukherjee-হেমন্ত-মুখোপাধ্যায়ে/ | Habib | https://www.indiankalakar.com/lyrics_bengali_songs_by_singer_HABIB_WAHID_sid_5829.html | Andrew Kishore | https://lyrics71.net/artist/andrew-kishore/
@@ -24,7 +24,7 @@ Kazi Nazrul Islam | https://lyrics71.net/nazrul-geeti-lyrics/ | Lalon | https://
   |   | Arbovirus | https://lyrics71.net/artist/arbovirus/ |   |  
 
 
-| .Pre 2000 | Link | Post 2000 | Link | Mixed | Link |
+| Pre 2000 | Link | Post 2000 | Link | Mixed | Link |
 | --- | --- | --- | --- | --- | --- |
 | Manna Dey | https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi2p-evh9L_AhWRGlkFHcpkBb0QFnoECA4QAQ&url=https%3A%2F%2Fwww.indiankalakar.com%2Flyrics_bengali_songs_by_singer_MANNA_DEY_sid_325.html&usg=AOvVaw182eL_7PST6dhKfn2WO5Vf&opi=89978449 | Tahsan | https://lyrics71.net/artist/tahsan/ | Miles | https://banglaganlyrics.wordpress.com/tag/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A6%B8/ |
 | Hemonto Mukherjee | https://lyricsbengali.in/album/best-of-hemanta-mukherjee-%E0%A6%B9%E0%A7%87%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87/ | Habib | https://www.indiankalakar.com/lyrics_bengali_songs_by_singer_HABIB_WAHID_sid_5829.html | Andrew Kishore | https://lyrics71.net/artist/andrew-kishore/ |
