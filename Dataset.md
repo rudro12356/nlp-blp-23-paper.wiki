@@ -1,5 +1,5 @@
 # Preparation
-Below is table of the list of Bengali musicians and music bands we are relying on preparing our dataset
+Below is a table of the list of Bengali musicians and music bands we are relying on preparing our dataset. We are updating the dataset on a continuous basis for the project.
 
 | .Pre 2000 | Link | Post 2000 | Link | Mixed | Link |  |
 | --- | --- | --- | --- | --- | --- | --- |
