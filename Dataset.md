@@ -10,7 +10,7 @@ Below is a table of the list of Bengali musicians and music bands we are relying
 |  |  | Chirkutt | https://lyrics71.net/artist/chirkutt/ | SI Tutul |  |
 |  |  | Moving bappa majumdar to mixed |  | Sabina Yeasmin | https://lyrics71.net/artist/sabina-yasmin/ |
 | Rabindranath Tagore | https://lyrics71.net/rabindra-sangeet-lyrics/ | Arnob | https://lyrics71.net/artist/arnob/ | Runa Laila |  |
-| Kazi Nazrul Islam | https://lyrics71.net/nazrul-geeti-lyrics/ | Lalon | https://lyrics71.net/lalon-geeti-lyrics/ | Momtaz Begum | Done. |
+| Kazi Nazrul Islam | https://lyrics71.net/nazrul-geeti-lyrics/ | Lalon | https://lyrics71.net/lalon-geeti-lyrics/ | Momtaz Begum | jiosaavn.com |
 |  |  | Pritom | https://genius.com/artists/Pritom-hasan | Nogor Baul (James) | https://lyrics71.net/artist/james/ |
 |  |  | Topu | https://lyrics71.net/artist/topu/ | LRB (Ayub Bachchu) | https://bangla.band/all-lyrics/ |
 |  |  | Artcell | https://lyrics71.net/artist/artcell/ | Warfaze | https://lyrics71.net/artist/warfaze/ |
