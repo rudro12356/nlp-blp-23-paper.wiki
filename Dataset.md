@@ -28,4 +28,4 @@ Below is a table of the list of Bengali musicians and music bands we are relying
 1. Bangla Music Dataset (using musical features and not lyrics) - https://www.kaggle.com/datasets/afifaniks/bangla-music-dataset
 2. Initial source for collecting lyrics: https://lyrics71.net/
 3. Because of limited collection of Lyrics71, we instead opted to use https://jiosaavn.com
-(add more resources as you go)
+4. We also have used wikipedia to see timeline of songs, for instance - https://en.wikipedia.org/wiki/Bappa_Mazumder
