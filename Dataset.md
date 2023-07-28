@@ -1,6 +1,8 @@
 # Preparation
 Below is a table of the list of Bengali musicians and music bands we are relying on preparing our dataset. We are updating the dataset on a continuous basis for the project. As of the moment, we have added 13 artists into our dataset. The target songs for each artist is around 20 so that we can at least have 1000 songs in our dataset (currently 243 songs/observations are in the dataset).
 
+New update: The dataset has been updated and stands at 264 songs.
+
 | Pre 2000 | Link | Post 2000 | Link | Mixed | Link |
 | --- | --- | --- | --- | --- | --- |
 | Manna Dey | https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi2p-evh9L_AhWRGlkFHcpkBb0QFnoECA4QAQ&url=https%3A%2F%2Fwww.indiankalakar.com%2Flyrics_bengali_songs_by_singer_MANNA_DEY_sid_325.html&usg=AOvVaw182eL_7PST6dhKfn2WO5Vf&opi=89978449 | Tahsan | https://lyrics71.net/artist/tahsan/ | Miles | https://banglaganlyrics.wordpress.com/tag/%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%B2%E0%A6%B8/ |
