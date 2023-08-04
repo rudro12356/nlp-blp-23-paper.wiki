@@ -12,13 +12,13 @@ New update: The dataset has been updated and stands at 264 songs.
 |  |  | Chirkutt | https://lyrics71.net/artist/chirkutt/ | SI Tutul |  |
 |  |  | Moving bappa majumdar to mixed |  | Sabina Yeasmin | https://lyrics71.net/artist/sabina-yasmin/ |
 | Rabindranath Tagore | https://lyrics71.net/rabindra-sangeet-lyrics/ | Arnob | https://lyrics71.net/artist/arnob/ | Runa Laila |  |
-| Kazi Nazrul Islam | https://lyrics71.net/nazrul-geeti-lyrics/ | Lalon | https://lyrics71.net/lalon-geeti-lyrics/ | Momtaz Begum | jiosaavn.com |
+| Kazi Nazrul Islam | https://lyrics71.net/nazrul-geeti-lyrics/ | Lalon | https://lyrics71.net/lalon-geeti-lyrics/ | Momtaz Begum | Done. |
 |  |  | Pritom | https://genius.com/artists/Pritom-hasan | Nogor Baul (James) | https://lyrics71.net/artist/james/ |
 |  |  | Topu | https://lyrics71.net/artist/topu/ | LRB (Ayub Bachchu) | https://bangla.band/all-lyrics/ |
 |  |  | Artcell | https://lyrics71.net/artist/artcell/ | Warfaze | https://lyrics71.net/artist/warfaze/ |
 |  |  | Black | https://lyrics71.net/artist/black/ | Sanjeeb Choudhury | https://www.top50songs.info/artist.php?artist=Sanjib%20Chowdhury&v= |
 |  |  | Shunno | https://lyrics71.net/artist/shunno/ | Bappa Mojumder | [jiosaavn.com](http://jiosaavn.com/) |
-|  |  | Meghdol | https://lyrics71.net/artist/meghdol/ |  |  |
+|  |  | Meghdol | https://lyrics71.net/artist/meghdol/ | Nachiketa Chakraborty | [jiosaavn.com](http://jiosaavn.com/) |
 |  |  | Aurthohin | https://lyrics71.net/artist/aurthohin/ |  |  |
 |  |  | Shironamhin | https://lyrics71.net/artist/shironamhin/ |  |  |
 |  |  | Arbovirus | https://lyrics71.net/artist/arbovirus/ |  |  |
