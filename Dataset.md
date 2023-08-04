@@ -1,7 +1,7 @@
 # Preparation
 Below is a table of the list of Bengali musicians and music bands we are relying on preparing our dataset. We are updating the dataset on a continuous basis for the project. As of the moment, we have added 13 artists into our dataset. The target songs for each artist is around 20 so that we can at least have 1000 songs in our dataset (currently 243 songs/observations are in the dataset).
 
-New update: The dataset has been updated and stands at 264 songs.
+New update: The dataset has been updated and stands at 300 songs.
 
 | Pre 2000 | Link | Post 2000 | Link | Mixed | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -22,6 +22,9 @@ New update: The dataset has been updated and stands at 264 songs.
 |  |  | Aurthohin | https://lyrics71.net/artist/aurthohin/ |  |  |
 |  |  | Shironamhin | https://lyrics71.net/artist/shironamhin/ |  |  |
 |  |  | Arbovirus | https://lyrics71.net/artist/arbovirus/ |  |  |
+
+# Heuristics
+The genre in the dataset has been decided randomly and our listening preferences in the country. Pop and Rock are one of most recent and growing genres in the Bengali culture. We have Pop/ Modern genre to aim for songs that are modern and also has fast intrumental beats in the songs. Nachiketa is one of the phenomenal singers of Bengal, who has modern pop songs which were released before 2000s yet was ahead of his time. There is a column for Folk/Urban folk to capture the popular Lalon Sangeets and also songs that express a society's problem or current affairs such as politics(Nachiketa has songs in this regard).
 
 # Resources
 1. Bangla Music Dataset (using musical features and not lyrics) - https://www.kaggle.com/datasets/afifaniks/bangla-music-dataset
