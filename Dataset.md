@@ -1,5 +1,5 @@
 # Preparation
-Below is a table of the list of Bengali musicians and music bands we are relying on preparing our dataset. We are updating the dataset on a continuous basis for the project. As of the moment, we have added 13 artists into our dataset. The target songs for each artist is around 20 so that we can at least have 1000 songs in our dataset (currently 243 songs/observations are in the dataset).
+Below is a table of the list of Bengali musicians and music bands we are relying on preparing our dataset. We are updating the dataset on a continuous basis for the project. The target songs for each artist is around 20 so that we can at least have 1000 songs in our dataset.
 
 New update: The dataset has been updated and stands at 300 songs.
 
