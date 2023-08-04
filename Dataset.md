@@ -26,5 +26,5 @@ New update: The dataset has been updated and stands at 264 songs.
 # Resources
 1. Bangla Music Dataset (using musical features and not lyrics) - https://www.kaggle.com/datasets/afifaniks/bangla-music-dataset
 2. Initial source for collecting lyrics: https://lyrics71.net/
-3. Because of limited collection of Lyrics71, we instead opted to use https://jiosaavn.com
+3. Because of limited collection of Lyrics71, we instead opted to use https://jiosaavn.com (<artist> bangla song lyrics site:jiosaavn.com)
 4. We also have used wikipedia to see timeline of songs, for instance - https://en.wikipedia.org/wiki/Bappa_Mazumder
