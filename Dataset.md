@@ -26,8 +26,11 @@ New update: The dataset has been updated and stands at 300 songs.
 # Heuristics
 The genre in the dataset has been decided randomly and our listening preferences in the country. Pop and Rock are one of most recent and growing genres in the Bengali culture. We have Pop/ Modern genre to aim for songs that are modern and also has fast intrumental beats in the songs. Nachiketa is one of the phenomenal singers of Bengal, who has modern pop songs which were released before 2000s yet was ahead of his time. There is a column for Folk/Urban folk to capture the popular Lalon Sangeets and also songs that express a society's problem or current affairs such as politics(Nachiketa has songs in this regard).
 
+We recently found another large music dataset on Kaggle with around 4000+ observations and 10+ categories for the music genre. So, we will slightly change our approach that is use the kaggle dataset for pre-training and use our newly created dataset for testing purposes, EDAs and some other tasks.
+
 # Resources
 1. Bangla Music Dataset (using musical features and not lyrics) - https://www.kaggle.com/datasets/afifaniks/bangla-music-dataset
 2. Initial source for collecting lyrics: https://lyrics71.net/
 3. Because of limited collection of Lyrics71, we instead opted to use https://jiosaavn.com (<artist> bangla song lyrics site:jiosaavn.com)
 4. We also have used wikipedia to see timeline of songs, for instance - https://en.wikipedia.org/wiki/Bappa_Mazumder
+5. Kaggle song lyrics (2018) - https://www.kaggle.com/datasets/shakirulhasan/bangla-song-lyrics [Ahmed, Shafi, et al. "Bangla music lyrics classification." Proceedings of the 2022 8th International Conference on Computer Technology Applications. 2022.]
