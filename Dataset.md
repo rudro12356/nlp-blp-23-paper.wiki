@@ -26,7 +26,7 @@ New update: The dataset has been updated and stands at 300 songs.
 # Heuristics
 The genre in the dataset has been decided randomly and our listening preferences in the country. Pop and Rock are one of most recent and growing genres in the Bengali culture. We have Pop/ Modern genre to aim for songs that are modern and also has fast intrumental beats in the songs. Nachiketa is one of the phenomenal singers of Bengal, who has modern pop songs which were released before 2000s yet was ahead of his time. There is a column for Folk/Urban folk to capture the popular Lalon Sangeets and also songs that express a society's problem or current affairs such as politics(Nachiketa has songs in this regard).
 
-We recently found another large music dataset on Kaggle with around 4000+ observations and 10+ categories for the music genre. So, we will slightly change our approach that is use the kaggle dataset for pre-training and use our newly created dataset for testing purposes, EDAs and some other tasks.
+We recently found another large music dataset on Kaggle with around 4000+ observations and 20+ categories for the music genre. So, we will slightly change our approach that is use the kaggle dataset for pre-training and use our newly created dataset for testing purposes, EDAs and some other tasks. For the kaggle dataset, there have been some changes from our side such as melting down the 20+ genre categories into top 10 categories for the purpose of classification, e.g. polligeeti, hason raja, vawaiya are now all folk categories.
 
 # Resources
 1. Bangla Music Dataset (using musical features and not lyrics) - https://www.kaggle.com/datasets/afifaniks/bangla-music-dataset
