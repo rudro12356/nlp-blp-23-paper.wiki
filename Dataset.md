@@ -34,3 +34,4 @@ We recently found another large music dataset on Kaggle with around 4000+ observ
 3. Because of limited collection of Lyrics71, we instead opted to use https://jiosaavn.com (<artist> bangla song lyrics site:jiosaavn.com)
 4. We also have used wikipedia to see timeline of songs, for instance - https://en.wikipedia.org/wiki/Bappa_Mazumder
 5. Kaggle song lyrics (2018) - https://www.kaggle.com/datasets/shakirulhasan/bangla-song-lyrics [Ahmed, Shafi, et al. "Bangla music lyrics classification." Proceedings of the 2022 8th International Conference on Computer Technology Applications. 2022.]
+6. 4k Kaggle dataset scratch ntbk - https://docs.google.com/spreadsheets/d/e/2PACX-1vTlgIRDF8cHo6DuCAztKIYSKDdYkYo1CjraoIOPdR9hWUjT6mq2ute3rEC9YYGEPKiKIHjHk3MA1JZO/pub?gid=1889561266&single=true&output=csv
