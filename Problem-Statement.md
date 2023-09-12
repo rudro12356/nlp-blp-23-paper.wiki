@@ -24,7 +24,7 @@
     - Scenario 1: t1 is pre-2000 and t2 is post-2000 and the task is to predict the name of the artist (Y). In this case, the context is the time t1 and t2.
     - Scenario 2: t1 is one artist and t2 is another artist and the task is to predict the timeline of the lyrics (X).
 
-### Newfound challenge:
+-### Newfound challenge:
 If we use the verbatim lyrics as input (X), then say for lyrics of a song “ABC” written in 1995 will be no different in the year 2005. “ABC” will forever be considered a piece of lyrics written in the year 1995 (fact). So, the posterior class probability P_1995 (”ARTST-X”|”ABC”) will be equal to the posterior class probability P_2005 (”ARTIST-X”|”ABC”). Therefore, we will not be able to observe any concept drift if we use the verbatim lyrics as input (X).
     
     So, we will consider the distribution difference of the lyrics “ABC” and the distribution of some other lyrics “PQR”. We will define a “drift threshold” which will be a threshold of the distributional difference. If the distributional difference is within the “drift threshold”, we are ideally expecting the ML model to make a mistake. In such an occurrence, a predictive ML model will incorrectly predict either “ABC” to be from 2005 or “PQR” to be from 1995.
